@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide scrollbars globally */
+* {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+*::-webkit-scrollbar {
+  display: none; /* WebKit */
+}
+
+/* Custom scrollable container class */
+.scrollable-hidden {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+.scrollable-hidden::-webkit-scrollbar {
+  display: none; /* WebKit */
+}
+
+/* Custom zinc gradient background */
+.zinc-gradient {
+  background: linear-gradient(135deg, #ada996 0%, #f2f2f2 33%, #dbdbdb 66%, #eaeaea 100%);
+}
+
+/* Dark mode zinc gradient background */
+.zinc-gradient-dark {
+  background: linear-gradient(135deg, #374151 0%, #1f2937 25%, #111827 50%, #0f172a 100%);
+}
+
+/* Chart animations */
+@keyframes drawLine {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fadeInArea {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fillCircleAbsent {
+  from {
+    stroke-dashoffset: 351.86;
+  }
+  to {
+    stroke-dashoffset: 297.01;
+  }
+}
